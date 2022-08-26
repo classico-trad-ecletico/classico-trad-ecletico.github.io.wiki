@@ -48,7 +48,7 @@ Os títulos dos capítulos são meramente indicativos da temática a ser abordad
    - Jaraguá
      - Rua das Flores
    - Cidade de Goiás
-     - Onde?
+     - Largo do chafariz
 
 5. Tecidos predominantemente ecléticos
 
