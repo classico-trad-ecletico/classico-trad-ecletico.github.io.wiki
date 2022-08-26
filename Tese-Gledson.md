@@ -19,10 +19,6 @@ Os títulos dos capítulos são meramente indicativos da temática a ser abordad
 
      Como os autores definem o ecletismo? Para Luciano Patteta e Gustavo Rocha-Peixoto, é tudo a partir do neoclassicismo. Para outros autores...?
 
-   - Iconografia
-
-     Estilo propriamente dito (distinção entre neoclássico, eclético no sentido estrito e neocolonial)
-
    - Implantação
 
      Relação do edifício com o espaço público, em planta e elevação — afastamentos, posição da entrada, varandas, muros, etc.
@@ -30,6 +26,10 @@ Os títulos dos capítulos são meramente indicativos da temática a ser abordad
    - Caráter
 
      Arquitetura tagarela — como a iconografia do edifício expressa o seu propósito cívico (público/privado/religioso) ou mesmo a sua função no sentido mais específico (residencial/comercial/administrativo/etc.).
+
+   - Iconografia
+
+     Estilo propriamente dito (distinção entre neoclássico, eclético no sentido estrito, art déco e neocolonial).
 
 3. Iconografia
 
