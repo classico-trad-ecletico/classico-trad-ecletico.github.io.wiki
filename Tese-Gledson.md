@@ -5,9 +5,11 @@ Os títulos dos capítulos são meramente indicativos da temática a ser abordad
    Que corresponde ao projeto de pesquisa atualizado.
 
    - Apresentação do objeto
-   - Justificativa da relevância e motivação
+   - Justificativa da relevância e motivação (com um mínimo de revisão bibliográfica / estado da arte)
    - Problemática e objetivos
    - Metodologia
+
+   A revisão bibliográfica e a fundamentação teórica do projeto de pesquisa devem ser deslocadas em grande parte para os capítulos 2 e 3 abaixo:
 
 2. Contextualização do ecletismo
 
