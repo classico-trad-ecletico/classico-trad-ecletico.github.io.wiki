@@ -4,6 +4,11 @@ Os títulos dos capítulos são meramente indicativos da temática a ser abordad
 
    Que corresponde ao projeto de pesquisa atualizado.
 
+   - Apresentação do objeto
+   - Justificativa da relevância e motivação
+   - Problemática e objetivos
+   - Metodologia
+
 2. Contextualização do ecletismo
 
    Onde se faz uma revisão bibliográfica da historiografia sobre o ecletismo, na sua caracterização geral, no Brasil e em Goiás, e se discute até que ponto e de que modo é relevante a distinção entre o vernáculo luso-brasileiro, o neoclássico, o eclético e o art déco (ou o neoclássico e o art déco vão ser incluídos sob o guarda-chuva do ecletismo?).
