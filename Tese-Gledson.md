@@ -48,7 +48,7 @@ Os títulos dos capítulos são meramente indicativos da temática a ser abordad
    - Jaraguá
      - Rua das Flores
    - Cidade de Goiás
-     - Largo do chafariz
+     - Largo do chafariz e praça do coreto (circundando)
 
 5. Tecidos predominantemente ecléticos
 
