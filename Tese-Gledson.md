@@ -29,7 +29,7 @@ Os títulos dos capítulos são meramente indicativos da temática a ser abordad
 
    - Estilo
 
-     Estilo propriamente dito (distinção entre neoclássico, eclético no sentido estrito, art déco e neocolonial).
+     Estilo propriamente dito (distinção entre neoclássico, eclético no sentido estrito, art déco e neocolonial), usando para tanto a discussão dos elementos da arquitetura (da construção) e demais ornamentos.
 
    Os três últimos itens (implantação, caráter e estilo) tornam-se critérios de análise para os capítulos 4 e 5, mais abaixo.
 
