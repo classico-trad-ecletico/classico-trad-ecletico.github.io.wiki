@@ -27,9 +27,11 @@ Os títulos dos capítulos são meramente indicativos da temática a ser abordad
 
      Arquitetura tagarela — como a iconografia do edifício expressa o seu propósito cívico (público/privado/religioso) ou mesmo a sua função no sentido mais específico (residencial/comercial/administrativo/etc.).
 
-   - Iconografia
+   - Estilo
 
      Estilo propriamente dito (distinção entre neoclássico, eclético no sentido estrito, art déco e neocolonial).
+
+   Os três últimos itens (implantação, caráter e estilo) tornam-se critérios de análise para os capítulos 4 e 5, mais abaixo.
 
 3. Iconografia
 
