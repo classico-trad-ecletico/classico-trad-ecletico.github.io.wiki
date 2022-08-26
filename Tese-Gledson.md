@@ -37,7 +37,7 @@ Os títulos dos capítulos são meramente indicativos da temática a ser abordad
 
    Onde se estabelece a fundamentação teórica da análise da paisagem urbana por meio de percursos e da produção de imagens fotográficas ou desenhadas, conforme a experiência da dissertação de mestrado do Gledson.
 
-4. Paisagens vernáculas transformadas
+4. Tecidos vernáculos transformados
 
    - Pirenópolis
      - Ruas do Rosário e do Bonfim
@@ -50,7 +50,7 @@ Os títulos dos capítulos são meramente indicativos da temática a ser abordad
    - Cidade de Goiás
      - Onde?
 
-5. Paisagens predominantemente ecléticas
+5. Tecidos predominantemente ecléticos
 
    - Silvânia
    - Ipameri
