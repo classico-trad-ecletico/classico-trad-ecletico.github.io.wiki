@@ -40,7 +40,7 @@ Os títulos dos capítulos são meramente indicativos da temática a ser abordad
 4. Tecidos vernáculos transformados
 
    - Pirenópolis
-     - Ruas do Rosário e do Bonfim
+     - Ruas do Rosário, Aurora e do Bonfim
      - Ruas Direita e Nova
    - Corumbá
      - Praça alta
